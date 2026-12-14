@@ -2,7 +2,7 @@ import Lake
 open Lake DSL
 
 package «grip-json» where
-  version := v!"0.1.10"
+  version := v!"0.1.11"
   leanOptions := #[⟨`autoImplicit, false⟩, ⟨`relaxedAutoImplicit, false⟩]
 
 require grip from git
